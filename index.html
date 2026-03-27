@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMA Rehabilitación Integral | Fisioterapia en Monterrey</title>
+  <meta name="description" content="LUMA Rehabilitación Integral ofrece terapia física, ocupacional, respiratoria, integración sensorial, neuropsicología y terapia de lenguaje en Monterrey, México." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/jpeg" href="Assets/luma-logo.jpeg" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     HEADER
+══════════════════════════════════════════════════════════ -->
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <!-- Logo -->
+    <a href="index.html" class="logo" aria-label="LUMA Rehabilitación Integral - Inicio">
+      <img src="Assets/luma-logo.jpeg" alt="Logo LUMA Rehabilitación Integral" />
+    </a>
+
+    <!-- Navigation -->
+    <nav class="main-nav" role="navigation" aria-label="Navegación principal">
+      <a href="index.html" class="nav-link">Inicio</a>
+
+      <div class="nav-item">
+        <a href="#servicios" class="nav-link" data-scroll="#servicios">
+          Servicios <span class="dropdown-caret">▾</span>
+        </a>
+        <div class="dropdown-menu" role="menu">
+          <a href="servicios/terapia-fisica.html" class="dropdown-link" role="menuitem">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            Terapia Física
+          </a>
+          <a href="servicios/terapia-ocupacional.html" class="dropdown-link" role="menuitem">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Terapia Ocupacional
+          </a>
+          <a href="servicios/terapia-respiratoria.html" class="dropdown-link" role="menuitem">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 0 1 10 10c0 5-3 9-8 10"/><path d="M12 2a10 10 0 0 0-10 10c0 5 3 9 8 10"/><path d="M12 12a4 4 0 0 0 4 4"/><path d="M12 12a4 4 0 0 1-4 4"/></svg>
+            Terapia Respiratoria
+          </a>
+          <a href="servicios/integracion-sensorial.html" class="dropdown-link" role="menuitem">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            Integración Sensorial
+          </a>
+          <a href="servicios/neuropsicologia.html" class="dropdown-link" role="menuitem">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58A2.5 2.5 0 0 0 14.5 2Z"/></svg>
+            Neuropsicología
+          </a>
+          <a href="servicios/terapia-de-lenguaje.html" class="dropdown-link" role="menuitem">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Terapia de Lenguaje
+          </a>
+        </div>
+      </div>
+
+      <a href="sobre-nosotras.html" class="nav-link">Sobre Nosotras</a>
+      <a href="#contacto" class="nav-link" data-scroll="#contacto">Contacto</a>
+    </nav>
+
+    <!-- CTA + Mobile toggle -->
+    <div style="display:flex;align-items:center;gap:1rem;">
+      <a href="#agenda" class="btn btn-primary header-cta" data-scroll="#agenda" id="header-cta-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Reserva tu cita
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" id="menu-toggle-btn">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════════════ -->
+<section class="hero" id="inicio" aria-label="Sección principal">
+  <div class="hero-bg"></div>
+  <div class="hero-shapes">
+    <div class="hero-shape hero-shape-1"></div>
+    <div class="hero-shape hero-shape-2"></div>
+    <div class="hero-shape hero-shape-3"></div>
+  </div>
+
+  <div class="hero-content">
+    <!-- Text -->
+    <div class="hero-text">
+      <div class="hero-badge" role="img" aria-label="Clínica certificada">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        Rehabilitación Integral en Monterrey
+      </div>
+
+      <h1>
+        Rehabilitación<br />
+        <span>Integrativa y Empática</span><br />
+        para tu Bienestar
+      </h1>
+
+      <p class="hero-subtitle">
+        En LUMA acompañamos cada etapa de tu recuperación con un equipo multidisciplinario que te escucha, te entiende y diseña un plan centrado en <em>ti</em>.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#agenda" class="btn btn-primary btn-lg" data-scroll="#agenda" id="hero-cta-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Agenda tu valoración
+        </a>
+        <a href="#servicios" class="btn btn-outline-white btn-lg" data-scroll="#servicios" id="hero-services-btn">
+          Ver servicios
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-num">6+</span>
+          <span class="hero-stat-label">Especialidades</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">100%</span>
+          <span class="hero-stat-label">Atención personalizada</span>
+        </div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">MTY</span>
+          <span class="hero-stat-label">Monterrey, México</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Visual card -->
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3>Plan de Tratamiento Personalizado</h3>
+        <p>Cada paciente recibe una evaluación completa y un programa terapéutico a la medida de sus necesidades únicas.</p>
+        <div class="service-pills">
+          <span class="service-pill">Terapia Física</span>
+          <span class="service-pill">Neuropsicología</span>
+          <span class="service-pill">Lenguaje</span>
+          <span class="service-pill">Respiratoria</span>
+          <span class="service-pill">Sensorial</span>
+          <span class="service-pill">Ocupacional</span>
+        </div>
+      </div>
+
+      <!-- Floating badges -->
+      <div class="hero-floating hero-floating-1">
+        <div class="float-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="float-text">
+          <span class="float-title">Atención Integral</span>
+          <span class="float-sub">Equipo multidisciplinario</span>
+        </div>
+      </div>
+
+      <div class="hero-floating hero-floating-2">
+        <div class="float-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <div class="float-text">
+          <span class="float-title">Enfoque Empático</span>
+          <span class="float-sub">Tu bienestar, primero</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="scroll-indicator" aria-hidden="true">
+    <div class="scroll-mouse">
+      <div class="scroll-dot"></div>
+    </div>
+    <span>Descubre más</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     SERVICES
+══════════════════════════════════════════════════════════ -->
+<section class="services-section" id="servicios" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Lo que ofrecemos</span>
+      <h2 class="section-title" id="services-title">Nuestros Servicios de Rehabilitación Integral</h2>
+      <p class="section-subtitle">Un equipo de especialistas comprometidos con tu recuperación, listos para acompañarte desde la valoración inicial hasta tu plena funcionalidad.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- Terapia Física -->
+      <article class="service-card fade-up" aria-labelledby="svc-tf">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <h3 id="svc-tf">Terapia Física</h3>
+        <p>Diseñamos programas de ejercicio terapéutico, movilización articular y técnicas manuales para reducir el dolor, restaurar la movilidad y mejorar tu calidad de vida de forma progresiva y segura.</p>
+        <a href="servicios/terapia-fisica.html" class="service-link" aria-label="Saber más sobre Terapia Física">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </article>
+
+      <!-- Terapia Ocupacional -->
+      <article class="service-card fade-up fade-up-delay-1" aria-labelledby="svc-to">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3 id="svc-to">Terapia Ocupacional</h3>
+        <p>Potenciamos tu autonomía en las actividades de la vida diaria —autocuidado, trabajo, juego— adaptando el entorno y desarrollando habilidades funcionales para que vivas con independencia y confianza.</p>
+        <a href="servicios/terapia-ocupacional.html" class="service-link" aria-label="Saber más sobre Terapia Ocupacional">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </article>
+
+      <!-- Terapia Respiratoria -->
+      <article class="service-card fade-up fade-up-delay-2" aria-labelledby="svc-tr">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 0 1 10 10c0 5-3 9-8 10"/><path d="M12 2a10 10 0 0 0-10 10c0 5 3 9 8 10"/><path d="M12 12a4 4 0 0 0 4 4"/><path d="M12 12a4 4 0 0 1-4 4"/></svg>
+        </div>
+        <h3 id="svc-tr">Terapia Respiratoria</h3>
+        <p>Mejoramos la función pulmonar y la eficiencia ventilatoria mediante técnicas de higiene bronquial, manejo de secreciones y reeducación respiratoria para pacientes agudos y crónicos.</p>
+        <a href="servicios/terapia-respiratoria.html" class="service-link" aria-label="Saber más sobre Terapia Respiratoria">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </article>
+
+      <!-- Integración Sensorial -->
+      <article class="service-card fade-up fade-up-delay-3" aria-labelledby="svc-is">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+        </div>
+        <h3 id="svc-is">Integración Sensorial</h3>
+        <p>Trabajamos el procesamiento y organización de los estímulos sensoriales —táctiles, visuales, vestibulares— para favorecer el desarrollo motor, la atención y las habilidades de aprendizaje en niños y adultos.</p>
+        <a href="servicios/integracion-sensorial.html" class="service-link" aria-label="Saber más sobre Integración Sensorial">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </article>
+
+      <!-- Neuropsicología -->
+      <article class="service-card fade-up fade-up-delay-4" aria-labelledby="svc-np">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96-.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58A2.5 2.5 0 0 1 9.5 2Z"/><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96-.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58A2.5 2.5 0 0 0 14.5 2Z"/></svg>
+        </div>
+        <h3 id="svc-np">Neuropsicología</h3>
+        <p>Evaluamos y estimulamos las funciones cognitivas —memoria, atención, lenguaje, funciones ejecutivas— para acompañar la recuperación tras lesiones cerebrales y apoyar el desarrollo en condiciones del neurodesarrollo.</p>
+        <a href="servicios/neuropsicologia.html" class="service-link" aria-label="Saber más sobre Neuropsicología">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </article>
+
+      <!-- Terapia de Lenguaje -->
+      <article class="service-card fade-up fade-up-delay-5" aria-labelledby="svc-tl">
+        <div class="service-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <h3 id="svc-tl">Terapia de Lenguaje</h3>
+        <p>Intervenimos en trastornos de la comunicación oral y escrita, habla y deglución —desde dislalias y tartamudez hasta afasias— para que cada persona exprese sus ideas con seguridad y fluidez.</p>
+        <a href="servicios/terapia-de-lenguaje.html" class="service-link" aria-label="Saber más sobre Terapia de Lenguaje">
+          Saber más
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     ABOUT TEASER
+══════════════════════════════════════════════════════════ -->
+<section class="about-section" id="nosotras" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-grid">
+      <!-- Text -->
+      <div class="about-text fade-up">
+        <span class="section-tag">Nuestro equipo</span>
+        <h2 class="section-title" id="about-title">Conoce al Equipo LUMA</h2>
+        <p>En LUMA Rehabilitación Integral creemos que la verdadera recuperación va más allá de los ejercicios y las técnicas clínicas: nace del vínculo genuino entre terapeuta y paciente. Nuestro equipo combina formación especializada de primer nivel con una sensibilidad profunda hacia las necesidades individuales de cada persona, lo que nos permite crear planes de tratamiento que respetan el ritmo, las metas y el contexto de vida de quien atendemos.</p>
+        <p>Nos mueve la convicción de que entender al paciente en su integridad —sus emociones, su entorno familiar y sus aspiraciones— es tan importante como dominar el conocimiento técnico. Por eso, en cada sesión encontrarás profesionales que escuchan antes de intervenir, que explican cada paso del proceso y que celebran contigo cada logro, por pequeño que parezca.</p>
+
+        <div class="about-badges">
+          <div class="about-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            Equipo multidisciplinario
+          </div>
+          <div class="about-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            Enfoque humano
+          </div>
+          <div class="about-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            Basado en evidencia
+          </div>
+        </div>
+
+        <a href="sobre-nosotras.html" class="btn btn-outline" id="about-btn">
+          Conoce nuestra historia
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <!-- Visual collage -->
+      <div class="about-visual fade-up fade-up-delay-2">
+        <div class="about-img-main">
+          <div class="about-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Foto de fundadora 1</span>
+          </div>
+        </div>
+        <div class="about-img-secondary">
+          <div class="about-img-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <span>Foto de fundadora 2</span>
+          </div>
+        </div>
+        <div class="about-accent-dot"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     BOOKING / AGENDA
+══════════════════════════════════════════════════════════ -->
+<section class="booking-section" id="agenda" aria-labelledby="booking-title">
+  <div class="container">
+    <div class="booking-inner">
+      <!-- Text -->
+      <div class="booking-text fade-up">
+        <span class="section-tag" style="-webkit-text-fill-color:var(--cyan-light);background:none;">Da el primer paso</span>
+        <h2 id="booking-title">Da el primer paso<br />hacia tu bienestar</h2>
+        <p>Reservar con LUMA es simple. Elige el día y hora que mejor se adapte a tu agenda y uno de nuestros especialistas estará listo para recibirte.</p>
+
+        <div class="booking-features">
+          <div class="booking-feature">
+            <div class="feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </div>
+            Valoración inicial sin costo adicional
+          </div>
+          <div class="booking-feature">
+            <div class="feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            Agenda flexible de lunes a sábado
+          </div>
+          <div class="booking-feature">
+            <div class="feat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91A16 16 0 0 0 14 15.82l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            Confirmación inmediata por WhatsApp
+          </div>
+        </div>
+
+        <a href="#" class="btn btn-primary btn-lg" id="whatsapp-btn" onclick="window.open('https://wa.me/528110000000?text=Hola%20LUMA%2C%20quiero%20agendar%20una%20cita','_blank');return false;">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.977 0C5.363 0 0 5.363 0 11.977c0 2.083.537 4.042 1.481 5.747L.054 23.946l6.376-1.405A11.931 11.931 0 0 0 11.977 24C18.591 24 24 18.637 24 12.023 24 5.41 18.637 0 12.023 0h-.046zm0 21.818a9.834 9.834 0 0 1-5.018-1.373l-.36-.214-3.735.979 1-3.637-.234-.373A9.833 9.833 0 0 1 2.182 12c0-5.409 4.406-9.818 9.818-9.818S21.818 6.591 21.818 12s-4.409 9.818-9.841 9.818z"/></svg>
+          Agendar por WhatsApp
+        </a>
+      </div>
+
+      <!-- Calendar widget -->
+      <div class="calendar-widget fade-up fade-up-delay-2" role="group" aria-label="Selector de fecha para cita">
+        <div class="calendar-header">
+          <button class="cal-nav-btn" id="calPrev" aria-label="Mes anterior">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <h4 id="calMonth">Cargando...</h4>
+          <button class="cal-nav-btn" id="calNext" aria-label="Mes siguiente">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+
+        <div class="calendar-grid" id="calDays" role="grid" aria-label="Calendario">
+          <div class="cal-day-name">Do</div>
+          <div class="cal-day-name">Lu</div>
+          <div class="cal-day-name">Ma</div>
+          <div class="cal-day-name">Mi</div>
+          <div class="cal-day-name">Ju</div>
+          <div class="cal-day-name">Vi</div>
+          <div class="cal-day-name">Sá</div>
+        </div>
+
+        <div class="time-slots" id="timeSlotsWrap" style="display:none;" role="group" aria-label="Horarios disponibles">
+          <div class="time-slot" tabindex="0">9:00 am</div>
+          <div class="time-slot" tabindex="0">10:00 am</div>
+          <div class="time-slot" tabindex="0">11:00 am</div>
+          <div class="time-slot" tabindex="0">12:00 pm</div>
+          <div class="time-slot" tabindex="0">4:00 pm</div>
+          <div class="time-slot" tabindex="0">5:00 pm</div>
+        </div>
+
+        <div class="calendar-footer">
+          <a href="#" class="btn btn-primary" style="width:100%;justify-content:center;" id="calendar-book-btn" onclick="window.open('https://wa.me/528110000000?text=Quiero%20agendar%20una%20cita','_blank');return false;">
+            Confirmar cita
+          </a>
+          <p class="calendly-note">
+            También puedes agendar directamente por<br />
+            <a href="https://wa.me/528110000000" target="_blank" rel="noopener" style="color:var(--cyan-light);">WhatsApp</a> o llamando al <a href="tel:+528110000000" style="color:var(--cyan-light);">(811) 000-0000</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     LOCATION
+══════════════════════════════════════════════════════════ -->
+<section class="location-section" id="contacto" aria-labelledby="location-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Encuéntranos</span>
+      <h2 class="section-title" id="location-title">Dónde puedes encontrarnos</h2>
+    </div>
+
+    <div class="location-grid">
+      <!-- Info -->
+      <div class="location-info fade-up">
+        <div class="location-detail">
+          <div class="location-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="location-detail-text">
+            <strong>Dirección</strong>
+            <span>Corpus Christi 2313<br />Monterrey, Nuevo León, México</span>
+          </div>
+        </div>
+
+        <div class="location-detail">
+          <div class="location-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="location-detail-text">
+            <strong>Horario de Atención</strong>
+            <span>Lunes – Viernes: 8:00 am – 7:00 pm<br />Sábado: 9:00 am – 2:00 pm</span>
+          </div>
+        </div>
+
+        <div class="location-detail">
+          <div class="location-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91A16 16 0 0 0 14 15.82l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="location-detail-text">
+            <strong>Teléfono / WhatsApp</strong>
+            <span><a href="tel:+528110000000" style="color:var(--cyan)">(811) 000-0000</a></span>
+          </div>
+        </div>
+
+        <div class="location-detail">
+          <div class="location-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="location-detail-text">
+            <strong>Correo Electrónico</strong>
+            <span><a href="mailto:contacto@lumarehab.mx" style="color:var(--cyan)">contacto@lumarehab.mx</a></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="map-container fade-up fade-up-delay-2">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3596.398!2d-100.3161!3d25.6866!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662952c4beb22b3%3A0x72b7fe0b6ca61fe4!2sCorpus+Christi+2313%2C+Monterrey%2C+N.L.%2C+M%C3%A9xico!5e0!3m2!1ses!2smx!4v1680000000000!5m2!1ses!2smx"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación de LUMA Rehabilitación Integral en Corpus Christi 2313, Monterrey"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     INSTAGRAM / SOCIAL
+══════════════════════════════════════════════════════════ -->
+<section class="social-section" aria-labelledby="social-title">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Síguenos</span>
+      <h2 class="section-title" id="social-title">Síguenos en nuestro día a día</h2>
+      <p class="section-subtitle">Tips de salud, ejercicios, noticias del equipo y detrás de escena de nuestra clínica.</p>
+    </div>
+
+    <div class="insta-grid">
+      <!-- Post 1: Tips de salud -->
+      <div class="insta-card" aria-label="Post de Instagram: Tips de salud">
+        <div class="insta-card-bg insta-bg-1">
+          <div class="insta-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+            <span>Tips de Salud</span>
+          </div>
+        </div>
+        <div class="insta-card-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          <span>Ver en Instagram</span>
+        </div>
+      </div>
+
+      <!-- Post 2: Ejercicios -->
+      <div class="insta-card" aria-label="Post de Instagram: Ejercicios terapéuticos">
+        <div class="insta-card-bg insta-bg-2">
+          <div class="insta-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+            <span>Ejercicios</span>
+          </div>
+        </div>
+        <div class="insta-card-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          <span>Ver en Instagram</span>
+        </div>
+      </div>
+
+      <!-- Post 3: Detrás de escena -->
+      <div class="insta-card" aria-label="Post de Instagram: Detrás de escena">
+        <div class="insta-card-bg insta-bg-3">
+          <div class="insta-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <span>Nuestro Equipo</span>
+          </div>
+        </div>
+        <div class="insta-card-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          <span>Ver en Instagram</span>
+        </div>
+      </div>
+
+      <!-- Post 4: Noticias -->
+      <div class="insta-card" aria-label="Post de Instagram: Noticias de la clínica">
+        <div class="insta-card-bg insta-bg-4">
+          <div class="insta-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <span>Novedades</span>
+          </div>
+        </div>
+        <div class="insta-card-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          <span>Ver en Instagram</span>
+        </div>
+      </div>
+
+      <!-- Post 5: Motivación -->
+      <div class="insta-card" aria-label="Post de Instagram: Motivación">
+        <div class="insta-card-bg insta-bg-5">
+          <div class="insta-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+            <span>Motivación</span>
+          </div>
+        </div>
+        <div class="insta-card-overlay">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+          <span>Ver en Instagram</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="social-cta">
+      <a href="https://www.instagram.com/luma_rehab" target="_blank" rel="noopener" class="btn btn-outline" id="instagram-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        Síguenos en @LUMA_rehab
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-grid">
+    <!-- Brand -->
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <img src="Assets/luma-logo.jpeg" alt="LUMA Rehabilitación Integral" />
+        <div class="footer-logo-text">
+          <span class="footer-logo-name">LUMA</span>
+          <span class="footer-logo-sub">Rehabilitación Integral</span>
+        </div>
+      </div>
+      <p class="footer-desc">Clínica de rehabilitación multidisciplinaria en Monterrey, comprometida con el bienestar integral de cada paciente a través de un enfoque empático y basado en evidencia.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/luma_rehab" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram de LUMA">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="https://www.facebook.com/lumarehab" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook de LUMA">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/528110000000" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp de LUMA">
+          <svg viewBox="0 0 24 24" fill="currentColor" style="width:16px;height:16px"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h5>Servicios</h5>
+      <ul class="footer-links">
+        <li><a href="servicios/terapia-fisica.html" class="footer-link">Terapia Física</a></li>
+        <li><a href="servicios/terapia-ocupacional.html" class="footer-link">Terapia Ocupacional</a></li>
+        <li><a href="servicios/terapia-respiratoria.html" class="footer-link">Terapia Respiratoria</a></li>
+        <li><a href="servicios/integracion-sensorial.html" class="footer-link">Integración Sensorial</a></li>
+        <li><a href="servicios/neuropsicologia.html" class="footer-link">Neuropsicología</a></li>
+        <li><a href="servicios/terapia-de-lenguaje.html" class="footer-link">Terapia de Lenguaje</a></li>
+      </ul>
+    </div>
+
+    <!-- Quick links -->
+    <div class="footer-col">
+      <h5>Navegación</h5>
+      <ul class="footer-links">
+        <li><a href="index.html" class="footer-link">Inicio</a></li>
+        <li><a href="sobre-nosotras.html" class="footer-link">Sobre Nosotras</a></li>
+        <li><a href="#agenda" class="footer-link" data-scroll="#agenda">Agendar Cita</a></li>
+        <li><a href="#contacto" class="footer-link" data-scroll="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-col">
+      <h5>Contacto</h5>
+      <div class="footer-contact">
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Corpus Christi 2313, Monterrey, N.L., México</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91A16 16 0 0 0 14 15.82l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+528110000000" style="color:rgba(255,255,255,.65)">(811) 000-0000</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:contacto@lumarehab.mx" style="color:rgba(255,255,255,.65)">contacto@lumarehab.mx</a>
+        </div>
+        <a href="#agenda" class="btn btn-primary" data-scroll="#agenda" style="margin-top:.5rem;" id="footer-cta-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Agendar cita
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="footer-bottom">
+    <span>© 2025 LUMA Rehabilitación Integral. Todos los derechos reservados.</span>
+    <div style="display:flex;gap:1.5rem;">
+      <a href="#" class="footer-link" style="color:rgba(255,255,255,.4)">Aviso de Privacidad</a>
+      <a href="#" class="footer-link" style="color:rgba(255,255,255,.4)">Términos de Uso</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
